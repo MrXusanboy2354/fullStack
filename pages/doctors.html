@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediBase - Shifokorlar</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2>MediBase</h2>
+            <button class="close-btn" id="closeSidebar">✕</button>
+        </div>
+        
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="nav-link">Dashboard</a>
+            <a href="doctors.html" class="nav-link active">Shifokorlar</a>
+            <a href="patients.html" class="nav-link">Bemorlar</a>
+            <a href="diagnosis.html" class="nav-link">Tashxislar</a>
+            <a href="appointments.html" class="nav-link">Qabullar</a>
+            <a href="profile.html" class="nav-link">Profil</a>
+        </nav>
+        
+        <button class="logout-btn" id="logoutBtn">Chiqish</button>
+    </div>
+    
+    <!-- Main content -->
+    <div class="main-content">
+        <div class="topbar">
+            <button class="menu-btn" id="menuBtn">☰</button>
+            <h1>Shifokorlar</h1>
+            <div class="user-info">
+                <span id="userName">User</span>
+            </div>
+        </div>
+        
+        <div class="content">
+            <!-- Qidiruv va qo'shish -->
+            <div class="action-bar">
+                <input type="text" id="searchInput" placeholder="Shifokor qidirish..." class="search-input">
+                <button class="btn-primary" id="addDoctorBtn">+ Shifokor qo'shish</button>
+            </div>
+            
+            <!-- Shifokorlar jadvali -->
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Ism</th>
+                            <th>Bo'lim</th>
+                            <th>Telefon</th>
+                            <th>Tajriba</th>
+                            <th>Amallar</th>
+                        </tr>
+                    </thead>
+                    <tbody id="doctorsTable">
+                        <tr>
+                            <td colspan="5" class="text-center">Yuklanmoqda...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Modal - Shifokor qo'shish/tahrirlash -->
+    <div id="doctorModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Shifokor qo'shish</h2>
+                <button class="close-modal" id="closeModal">✕</button>
+            </div>
+            
+            <form id="doctorForm">
+                <div class="form-group">
+                    <label>To'liq ism</label>
+                    <input type="text" id="fullname" required>
+                    <small id="nameError" class="error-text"></small>
+                </div>
+                
+                <div class="form-group">
+                    <label>Bo'lim</label>
+                    <input type="text" id="department" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Telefon</label>
+                    <input type="tel" id="phone" maxlength="13" pattern="[0-9]+" required>
+                    <small id="phoneError" class="error-text"></small>
+                </div>
+                
+                <div class="form-group">
+                    <label>Tajriba (yil)</label>
+                    <input type="number" id="experience" required>
+                </div>
+                
+                <div class="modal-footer">
+                    <button type="button" class="btn-secondary" id="cancelBtn">Bekor qilish</button>
+                    <button type="submit" class="btn-primary">Saqlash</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+    <!-- Loading spinner -->
+    <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+    </div>
+    
+    <!-- Toast notification -->
+    <div id="toast" class="toast"></div>
+    
+    <script src="../js/doctors.js"></script>
+</body>
+</html>

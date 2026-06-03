@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediBase - Profil</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2>MediBase</h2>
+            <button class="close-btn" id="closeSidebar">✕</button>
+        </div>
+        
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="nav-link">Dashboard</a>
+            <a href="doctors.html" class="nav-link">Shifokorlar</a>
+            <a href="patients.html" class="nav-link">Bemorlar</a>
+            <a href="diagnosis.html" class="nav-link">Tashxislar</a>
+            <a href="appointments.html" class="nav-link">Qabullar</a>
+            <a href="profile.html" class="nav-link active">Profil</a>
+        </nav>
+        
+        <button class="logout-btn" id="logoutBtn">Chiqish</button>
+    </div>
+    
+    <!-- Main content -->
+    <div class="main-content">
+        <div class="topbar">
+            <button class="menu-btn" id="menuBtn">☰</button>
+            <h1>Profil</h1>
+            <div class="user-info">
+                <span id="userName">User</span>
+            </div>
+        </div>
+        
+        <div class="content">
+            <div class="profile-container">
+                <div class="profile-card">
+                    <div class="profile-avatar">
+                        <div class="avatar-circle">
+                            <span id="avatarInitial">U</span>
+                        </div>
+                    </div>
+                    
+                    <div class="profile-info">
+                        <div class="info-row">
+                            <label>To'liq ism:</label>
+                            <span id="profileName">-</span>
+                        </div>
+                        
+                        <div class="info-row">
+                            <label>Username:</label>
+                            <span id="profileUsername">-</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Loading spinner -->
+    <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+    </div>
+    
+    <script src="../js/profile.js"></script>
+</body>
+</html>

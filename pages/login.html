@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediBase - Kirish</title>
+    <link rel="stylesheet" href="../css/login.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-box">
+            <div class="logo">
+                <h1>MediBase</h1>
+                <p>Oilaviy klinika tizimi</p>
+            </div>
+            
+            <form id="loginForm" autocomplete="off">
+                <div class="input-group">
+                    <label>Username</label>
+                    <input type="text" id="username" name="username" placeholder="Username kiriting" autocomplete="off" required>
+                </div>
+                
+                <div class="input-group">
+                    <label>Parol</label>
+                    <input type="password" id="password" name="password" placeholder="Parol kiriting" autocomplete="new-password" required>
+                </div>
+                
+                <button type="submit" class="btn-login">Kirish</button>
+            </form>
+            
+            <div class="demo-info">
+                <p class="demo-title">Akkauntingiz yo'qmi? Admin account:</p>
+            </div>
+        </div>
+        
+        <!-- Demo Account -->
+        <div class="demo-accounts">
+            <div class="demo-card">
+                <h3>👨‍💼 ADMIN</h3>
+                <div class="demo-item">
+                    <span>Username:</span>
+                    <strong>admin</strong>
+                </div>
+                <div class="demo-item">
+                    <span>Password:</span>
+                    <strong>admin123</strong>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Toast notification -->
+    <div id="toast" class="toast"></div>
+    
+    <script src="../js/login.js"></script>
+</body>
+</html>
